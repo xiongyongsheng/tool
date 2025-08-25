@@ -1,0 +1,30 @@
+{
+  "name": "@xiongyongsheng/tool",
+  "version": "1.0.0",
+  "description": "个人工具库",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "dev": "tsc --watch",
+    "build": "tsc",
+    "test": "jest",
+    "prepublishOnly": "pnpm run build"
+  },
+  "keywords": [
+    "tool",
+    "utils"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "author": "xiongyongsheng",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "@types/node": "^24.3.0",
+    "jest": "^30.0.5",
+    "ts-jest": "^29.4.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  }
+}
