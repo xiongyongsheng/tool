@@ -8,3 +8,10 @@ export {
   showMenu,
   type WxAuthParams,
 } from "./utils/mp-weixin";
+
+export {
+  paginate,
+  asyncPaginate,
+  type PaginationParams,
+  type PaginationResult,
+} from "./utils/db/paginate";
