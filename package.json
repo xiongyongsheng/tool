@@ -1,6 +1,6 @@
 {
   "name": "@xiongyongsheng/tool",
-  "version": "1.0.1",
+  "version": "1.0.3",
   "description": "个人工具库",
   "type": "module",
   "main": "./dist/index.cjs",
@@ -20,7 +20,7 @@
   ],
   "scripts": {
     "dev": "vite",
-    "build": "tsc && vite build --watch",
+    "build": "tsc && vite build",
     "preview": "vite preview",
     "type-check": "tsc --noEmit",
     "prepublishOnly": "pnpm run build"
@@ -33,6 +33,10 @@
     "access": "public"
   },
   "author": "xiongyongsheng",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xiongyongsheng/tool.git"
+  },
   "license": "ISC",
   "devDependencies": {
     "@types/node": "^24.3.0",
